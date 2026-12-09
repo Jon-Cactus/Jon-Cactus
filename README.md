@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Jonathan</h1>
 <h3 align="center">A Full-stack developer based in Tokyo.</h3>
 
-- 🔭 I’m currently working on [HanashiAI](hanashiai.site)
+- 🔭 I’m currently working on [HanashiAI](www.hanashiai.site)
+
+- 💪 I am particularly proud of [Ultimate-Tic-Tac-Toe](www.uttt.online)
 
 - 🌱 I’m currently learning **Vue**
-
-- 💪 I am particularly proud of [Ultimate-Tic-Tac-Toe](uttt.online)
 
 - 💬 Ask me about **Ruby, Rails, React**
 
