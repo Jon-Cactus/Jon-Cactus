@@ -1,21 +1,21 @@
 <h1 align="center">Hi 👋, I'm Jonathan</h1>
 <h3 align="center">A Full-stack developer based in Tokyo.</h3>
 
-- 🔭 I’m currently working on [HanashiAI](www.hanashiai.site)
+- 🔭 I’m currently working on: [HanashiAI](www.hanashiai.site)
 
-- 💪 I am particularly proud of [Ultimate-Tic-Tac-Toe](www.uttt.online)
+- 💪 I am particularly proud of: [Ultimate-Tic-Tac-Toe](www.uttt.online)
 
-- 🌱 I’m currently learning **Vue**
+- 🌱 I’m currently learning: **Vue**
 
-- 💬 Ask me about **Ruby, Rails, React**
+- 💬 Ask me about: **Ruby, Rails, React**
 
-- 📫 How to reach me **jonathan.tc.spence@gmail.com**
+- 📫 How to reach me: **jonathan.tc.spence@gmail.com**
 
-- ⚡ Fun fact **I make perfume on the side**
+- ⚡ Fun fact: **I make perfume on the side**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/jonathan-spence-a3b7b8242/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jonathan spence" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/jonny-spence/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jonathan spence" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
