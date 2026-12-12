@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Jonathan</h1>
 <h3 align="center">A Full-stack developer based in Tokyo.</h3>
 
-- 🔭 I’m currently working on: [HanashiAI](www.hanashiai.site)
+- 🔭 I’m currently working on: [HanashiAI](https://github.com/Jon-Cactus/hanashiAI))
 
-- 💪 I am particularly proud of: [Ultimate-Tic-Tac-Toe](www.uttt.online)
+- 💪 I am particularly proud of: [[Ultimate-Tic-Tac-Toe](https://github.com/Jon-Cactus/ultimate-tic-tac-toe)
 
 - 🌱 I’m currently learning: **Vue**
 
